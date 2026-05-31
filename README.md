@@ -1,5 +1,4 @@
 # Vocalytics: Empowering Voices with AI
-### DubHacks '24
 
 ## Goal
 
